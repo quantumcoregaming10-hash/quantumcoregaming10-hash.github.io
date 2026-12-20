@@ -1,5 +1,5 @@
 OWNERDOMAIN=quantumcoregaming10-hash.github.io
-google.com, pub-2169290026589776, DIRECT, f08c47fec0942fa0
+google.com, pub-7340282191793835, DIRECT, f08c47fec0942fa0
 
 vungle.com,6aa95eb18770bfafcf0d47ce,DIRECT,c107d686becd2d77
 33across.com,001Pg0000197KcKIAU,RESELLER,bbea06d9c4d2853c
