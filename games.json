@@ -16,6 +16,71 @@
       "status": "live",
       "playstoreUrl": "https://play.google.com/store/apps/details?id=quantum.core.idle.pizza.house.game",
       "platforms": ["android"]
+    },
+    {
+      "id": "arrow-escape",
+      "name": "Arrow Escape: Tap Away Puzzle",
+      "tagline": "Tap arrows away in the right order and clear the grid",
+      "description": "A calm, clever arrow puzzle where every tap counts. Send each arrow flying off the board, but only when its path is clear. Hundreds of levels, no timer, and it plays offline.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbmNVbot8WTXBC4_11B_UmqonRzNrhuAB_98smFQjnqx9LJNakI3WuagKOT19eLqfmHkUWTh-9D975_J9aOtrQPYWR1aW0=s256",
+      "accentColor": "#3d8bfd",
+      "status": "live",
+      "playstoreUrl": "https://play.google.com/store/apps/details?id=com.quantumcore.candy.arrow.escape",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "id": "ring-escape",
+      "name": "Ring Escape: Rotate Puzzle",
+      "tagline": "Rotate the rings, find the path and escape",
+      "description": "Spin each ring, line up the gaps and clear the way out. Levels start simple and grow trickier, with hints when you get stuck. No timers, and it plays offline.",
+      "icon": "https://play-lh.googleusercontent.com/pYV8sWo_K2v6RYU21pvpB8b_1a27_scULJHs2s8_n1EyGSvqt2cQmIUdWgE-VUlBsui5ep-2EahaYKFqzAcHIEc=s256",
+      "accentColor": "#b05cff",
+      "status": "live",
+      "playstoreUrl": "https://play.google.com/store/apps/details?id=com.quantumcoregames.loop.lock2",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "id": "rotate-rings",
+      "name": "Rotate Rings: Untangle Puzzles",
+      "tagline": "Rotate the rings and solve the puzzle",
+      "description": "A ring puzzle game about turning and untangling. Rotate the rings and work out each puzzle.",
+      "icon": "https://play-lh.googleusercontent.com/6z18Cg6j84AeybTa-3el3QxLISPmNVRBBYGMueOANtTvw81t_PTUfVQBbXHd2KcG8Y4MwIx81pGlJCZmYE7d=s256",
+      "accentColor": "#4dd0a7",
+      "status": "live",
+      "playstoreUrl": "https://play.google.com/store/apps/details?id=quantum.core.rotate.rings.untangle.puzzles.game",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "id": "cannon-smash",
+      "name": "Cannon Smash: Royal Crush Game",
+      "tagline": "Fire your cannon and bring the towers down",
+      "description": "A 3D physics puzzle where every shot matters. Aim for the weak spot, set off chain reactions and knock everything down before you run out of cannonballs.",
+      "icon": "https://play-lh.googleusercontent.com/fLq0f6n24PC-sQbc-lRv3znPnP51lJpXFjEbM5KEn82SvgRJvgWMPNitzbbOqU7R8SB9lvm76fcy8Z8S8GFY7w=s256",
+      "accentColor": "#ffb347",
+      "status": "live",
+      "playstoreUrl": "https://play.google.com/store/apps/details?id=com.quantumcoregames.tumblix.cannon.smash",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "id": "indian-bike",
+      "name": "Indian Bike Desi Gangster Game",
+      "tagline": "Ride Indian bikes through an open-world city",
+      "description": "Pick a bike and explore a 3D city of busy streets, highways and bridges, by day or night. Free roam at your own pace. Pre-register now on Google Play.",
+      "icon": "https://play-lh.googleusercontent.com/mvsoWdi_CT1GOgPg3X5ZBYyDBIdF-2iRvxpHbNusE4uw1LaxZa1athTtrGrue2NGVR7z37gIdxiGKZdTDje-ZL8=s256",
+      "accentColor": "#ff7043",
+      "status": "coming-soon",
+      "playstoreUrl": "https://play.google.com/store/apps/details?id=quantum.core.indian.bike.driving.desi.gangster.game",
+      "platforms": [
+        "android"
+      ]
     }
   ]
 }
