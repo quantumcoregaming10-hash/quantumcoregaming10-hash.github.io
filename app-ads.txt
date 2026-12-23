@@ -550,3 +550,8 @@ appnexus.com, 17973, RESELLER, f5ab79cb980f11d1
 bold-win.com, 1013, RESELLER, 71746737d0bab951
 my-cast.tv, 987033, RESELLER, 8c33fe1bd714ffd7
 triplelift.com, 8614, RESELLER, 6c33edb13117fd86
+monetrix.ai, 10761, RESELLER
+playdigo.com, 1965, RESELLER
+smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
+start.io, 131192070, RESELLER
+undertone.com, 4325, RESELLER
